@@ -1,0 +1,39 @@
+[
+    {
+        "content": [
+            {
+                "x": 10,
+                "y": 11.5
+            },
+            {
+                "x": 706,
+                "y": 11.5
+            },
+            {
+                "x": 706,
+                "y": 503.5
+            },
+            {
+                "x": 10,
+                "y": 503.5
+            }
+        ],
+        "rectMask": {
+            "xMin": 10,
+            "yMin": 11.5,
+            "width": 696,
+            "height": 492
+        },
+        "labels": {
+            "labelName": "not human detected",
+            "labelColor": "#ff0000",
+            "labelColorRGB": "255,0,0",
+            "visibility": false
+        },
+        "labelLocation": {
+            "x": 358,
+            "y": 257.5
+        },
+        "contentType": "rect"
+    }
+]

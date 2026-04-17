@@ -1,0 +1,76 @@
+[
+    {
+        "content": [
+            {
+                "x": 9,
+                "y": 122
+            },
+            {
+                "x": 197,
+                "y": 122
+            },
+            {
+                "x": 197,
+                "y": 432
+            },
+            {
+                "x": 9,
+                "y": 432
+            }
+        ],
+        "rectMask": {
+            "xMin": 9,
+            "yMin": 122,
+            "width": 188,
+            "height": 310
+        },
+        "labels": {
+            "labelName": "human detected",
+            "labelColor": "#ff0000",
+            "labelColorRGB": "255,0,0",
+            "visibility": false
+        },
+        "labelLocation": {
+            "x": 103,
+            "y": 277
+        },
+        "contentType": "rect"
+    },
+    {
+        "content": [
+            {
+                "x": 200,
+                "y": 316
+            },
+            {
+                "x": 289,
+                "y": 316
+            },
+            {
+                "x": 289,
+                "y": 365
+            },
+            {
+                "x": 200,
+                "y": 365
+            }
+        ],
+        "rectMask": {
+            "xMin": 200,
+            "yMin": 316,
+            "width": 89,
+            "height": 49
+        },
+        "labels": {
+            "labelName": "human detected",
+            "labelColor": "#ff0000",
+            "labelColorRGB": "255,0,0",
+            "visibility": false
+        },
+        "labelLocation": {
+            "x": 244.5,
+            "y": 340.5
+        },
+        "contentType": "rect"
+    }
+]
